@@ -1,0 +1,19 @@
+# Dependencias de la Práctica 03 (Python 3.12)
+# Instalar con:  pip install -r requirements.txt
+
+# Procesamiento y estadística
+numpy
+pandas
+scipy
+statsmodels        # Breusch-Pagan y prueba del término cuadrático (supuestos iii y iv)
+
+# Visualización
+matplotlib
+
+# Entorno de notebooks y tablero
+jupyter
+ipykernel
+ipywidgets
+
+# Reporte (solo para generar el .docx)
+python-docx

@@ -1,0 +1,429 @@
+id_evento,linea_produccion,turno,tipo_falla,duracion_paro_min
+F0357,L2,NOCTURNO,Mecánica,62
+F0202,L2,Nocturno,Eléctrica,34
+F0421,L1,Matutino,Eléctrica,38
+F0108,L2,Vespertino,Control,31
+F0017,L1,Matutino, Mecánica ,28
+F0135,L2,Vespertino,Hidráulica,54
+F0192,L2,Matutino,Mecánica,14
+F0147,L1,Matutino,Hidráulica,40
+F0028,L3,Nocturno, Hidráulica ,21
+F0297,L2,Matutino,Mecánica,17
+F0238,L3,Nocturno,Mecánica,34
+F0341,L3,Nocturno,Control,22
+F0272,L3,VESPERTINO, Eléctrica ,46
+F0106,L2,Vespertino,Eléctrica,25
+F0409,L1,Matutino,Hidráulica,25
+F0279,L3,NOCTURNO,Hidráulica,47
+F0167,L1,Matutino,Eléctrica,26
+F0103,L3,Vespertino,Eléctrica,25
+F0074,L3,Matutino,Hidráulica,31
+F0015,L2,Vespertino, Eléctrica ,37
+F0263,L1,Vespertino,Mecánica,40
+F0016,L3,Matutino,Hidráulica,28
+F0215,L1,Matutino,Hidráulica,35
+F0067,L3,Nocturno,Hidráulica,40
+F0375,L1,Nocturno,Mecánica,20
+F0162,L2,Vespertino,Eléctrica,18
+F0386,L1,Vespertino,Control,39
+F0261,L3,MATUTINO,Control,7
+F0089,L2,Vespertino,Mecánica,19
+F0062,L2,Nocturno, Hidráulica ,17
+F0237,L3,Nocturno,Mecánica,40
+F0082,L1,Vespertino,Mecánica,20
+F0396,L2,Matutino,HIDRÁULICA,19
+F0041,L3,Nocturno,Hidráulica,16
+F0128,L1,Vespertino,Eléctrica,27
+F0288,L2,Vespertino,Eléctrica,29
+F0158,L1,Vespertino,Hidráulica,30
+F0127,L2,Vespertino,Hidráulica,30
+F0212,L3,Matutino,ELÉCTRICA,15
+F0291,L3, Vespertino ,HIDRÁULICA,16
+F0417,L1,Matutino, Mecánica ,73
+F0155,L2,Vespertino,HIDRÁULICA,35
+F0117,L2,Vespertino,Eléctrica,34
+F0303,L1,Matutino,Mecánica,32
+F0322,L2,Matutino,Eléctrica,51
+F0411,L3,Nocturno,hidraulica,36
+F0137,L2,Vespertino,Eléctrica,16
+F0068,L1,Nocturno,Mecánica,46
+F0334,L2,Vespertino,Mecánica,41
+F0354,L1,Vespertino,Eléctrica,11
+F0274,L2,NOCTURNO,mecanica,55
+F0324,L2,VESPERTINO,Eléctrica,61
+F0262,L1,Matutino,Control,23
+F0131,L1,Matutino,control,21
+F0165,L3, Matutino ,Eléctrica,31
+F0154,L2,Vespertino,Mecánica,16
+F0285,L1,Nocturno,Mecánica,28
+F0385,L1,Matutino,Hidráulica,55
+F0308,L1,NOCTURNO,Control,16
+F0060,L1,Vespertino,Hidráulica,35
+F0315,L1,Matutino,Mecánica,15
+F0211,L1,Matutino,Mecánica,30
+F0115,L2,VESPERTINO,MECÁNICA,16
+F0344,L1,Matutino,Hidráulica,26
+F0390,L2,Vespertino,Eléctrica,69
+F0248,L2,Matutino,Eléctrica,34
+F0057,L2,Nocturno,Mecánica,42
+F0113,L1,Nocturno,hidraulica,21
+F0081,L1,Vespertino,Hidráulica,17
+F0025,L3,Matutino,Mecánica,19
+F0225,L2,Nocturno, Hidráulica ,34
+F0032,L1,vespertino,Eléctrica,36
+F0084,L3,Nocturno,Mecánica,26
+F0410,L1, Nocturno ,Eléctrica,9
+F0393,L2, Matutino ,Eléctrica,26
+F0408,L2,Nocturno,Eléctrica,25
+F0038,L2,Matutino,Mecánica,59
+F0383,L3,Vespertino,Hidráulica,60
+F0138,L1,MATUTINO,ELÉCTRICA,37
+F0156,L3,Matutino,Mecánica,27
+F0125,L3,Vespertino,Control,23
+F0104,L1, Vespertino ,Mecánica,29
+F0326,L1,Nocturno,Mecánica,22
+F0287,L3,Nocturno,hidraulica,50
+F0180,L3,Vespertino,Control,33
+F0234,L2,Matutino,Control,21
+F0266,L2,Nocturno,control,60
+F0369,L3,Vespertino,Hidráulica,43
+F0340,L2, Matutino ,Mecánica,28
+F0293,L1,Vespertino,Mecánica,62
+F0102,L2,MATUTINO,Control,27
+F0056,L1,Nocturno,Eléctrica,43
+F0251,L2,Nocturno,Eléctrica,28
+F0129,L1,Nocturno,Hidráulica,25
+F0362,L3,Matutino,Eléctrica,30
+F0298,L3,Matutino, Eléctrica ,14
+F0242,L1,Nocturno,mecanica,35
+F0283,L1,Matutino,Eléctrica,30
+F0231,L1,Vespertino, Hidráulica ,62
+F0195,L2,Matutino,electrica,19
+F0160,L3, Vespertino ,Hidráulica,19
+F0407,L1,NOCTURNO,Hidráulica,56
+F0245,L2,Nocturno,Control,26
+F0282,L2,Matutino,Hidráulica,26
+F0381,L1,MATUTINO,Mecánica,27
+F0176,L1,Nocturno,Eléctrica,27
+F0124,L3,vespertino,Mecánica,23
+F0083,L2,Matutino,Eléctrica,58
+F0054,L1,Nocturno,Hidráulica,26
+F0085,L3,Vespertino,Eléctrica,15
+F0371,L3, Vespertino ,Mecánica,24
+F0052,L1,Matutino,Eléctrica,13
+F0099,L2,Matutino,mecanica,30
+F0011,L1,Matutino,electrica,26
+F0419,L2,Vespertino,Control,44
+F0367,L1,Vespertino,electrica,17
+F0145,L3,matutino,HIDRÁULICA,30
+F0075,L1,Matutino,Hidráulica,56
+F0349,L1,Matutino,Hidráulica,35
+F0205,L3,Matutino,mecanica,35
+F0270,L2,Matutino,electrica,27
+F0271,L3,vespertino,mecanica,41
+F0024,L1,Nocturno,Mecánica,17
+F0252,L2,Vespertino,Eléctrica,30
+F0143,L1,Vespertino,Mecánica,26
+F0194,L2,Matutino,Eléctrica,11
+F0264,L1,Matutino,Mecánica,41
+F0359,L3, Matutino ,Hidráulica,19
+F0229,L2,Vespertino,Mecánica,23
+F0051,L2, Nocturno ,Mecánica,36
+F0039,L2,Matutino,Mecánica,12
+F0191,L2,Nocturno,Mecánica,15
+F0006,L2,NOCTURNO,Eléctrica,23
+F0076,L1,MATUTINO,Control,27
+F0048,L1,Matutino, Mecánica ,18
+F0047,L3,Nocturno,Mecánica,20
+F0071,L2, Nocturno ,Mecánica,57
+F0425,L1,nocturno,Mecánica,40
+F0080,L3,Nocturno,Hidráulica,26
+F0031,L1,Nocturno,Hidráulica,17
+F0239,L1,Vespertino,Eléctrica,56
+F0374,L1,MATUTINO,Eléctrica,41
+F0186,L3,Vespertino,Hidráulica,37
+F0116,L1,VESPERTINO,Control,26
+F0026,L2,Nocturno,Eléctrica,56
+F0066,L1,Matutino,MECÁNICA,41
+F0206,L2,Vespertino,Eléctrica,45
+F0370,L2,Matutino,Hidráulica,12
+F0244,L2,Nocturno,Mecánica,44
+F0255,L2,Matutino,Eléctrica,18
+F0414,L1,Nocturno,Mecánica,33
+F0069,L3,Matutino,MECÁNICA,19
+F0189,L3,Nocturno,Mecánica,36
+F0078,L1,Nocturno,Mecánica,100
+F0246,L2, Vespertino ,ELÉCTRICA,73
+F0232,L3,Vespertino,control,28
+F0226,L1,Vespertino,Mecánica,24
+F0059,L2,Matutino, Eléctrica ,24
+F0126,L1,Nocturno,Mecánica,19
+F0043,L2,matutino,Mecánica,39
+F0005,L1,Matutino,Eléctrica,22
+F0122,L3,Nocturno,Hidráulica,18
+F0197,L2,Matutino,Eléctrica,16
+F0219,L1,Vespertino,Mecánica,16
+F0187,L1,Vespertino,Mecánica,13
+F0314,L3, Matutino ,Hidráulica,29
+F0110,L1,Nocturno,Mecánica,23
+F0119,L2,NOCTURNO,Control,14
+F0260,L3,Vespertino,Eléctrica,40
+F0210,L2,Matutino, Eléctrica ,32
+F0007,L2,Nocturno,MECÁNICA,39
+F0305,L1,Matutino, Eléctrica ,70
+F0329,L1,Matutino,MECÁNICA,17
+F0368,L2,Nocturno,Eléctrica,17
+F0366,L2,Vespertino,Hidráulica,12
+F0190,L2,Nocturno,Eléctrica,62
+F0198,L1,Nocturno,mecanica,10
+F0249,L1,Vespertino, Control ,20
+F0292,L2,Nocturno,ELÉCTRICA,13
+F0387,L3,Vespertino,Hidráulica,79
+F0004,L2, Vespertino ,Eléctrica,23
+F0196,L2,Matutino,Mecánica,16
+F0123,L2,Nocturno,MECÁNICA,34
+F0079,L1,Vespertino,Mecánica,27
+F0365,L1,Matutino, Control ,27
+F0302,L1,Matutino,hidraulica,20
+F0065,L3,Nocturno,Control,16
+F0019,L2,VESPERTINO,Hidráulica,21
+F0295,L3,Nocturno, Hidráulica ,28
+F0152,L3,Nocturno,hidraulica,54
+F0416,L2,Matutino,Mecánica,21
+F0044,L3,Matutino,Eléctrica,19
+F0181,L2,Matutino,control,39
+F0300,L2,Vespertino,Hidráulica,13
+F0164,L3,NOCTURNO,Eléctrica,29
+F0304,L3,Matutino,Hidráulica,72
+F0141,L2,Matutino,Hidráulica,46
+F0345,L1, Matutino ,Mecánica,20
+F0404,L1,NOCTURNO,ELÉCTRICA,34
+F0422,L2,Matutino,CONTROL,30
+F0356,L2,Matutino,Hidráulica,55
+F0346,L1,Nocturno,Hidráulica,31
+F0273,L3,Vespertino,Control,27
+F0169,L2,Matutino,Mecánica,23
+F0389,L2,Vespertino,Hidráulica,18
+F0046,L3,Matutino,Eléctrica,47
+F0355,L3,Nocturno,Eléctrica,27
+F0144,L1,Matutino,Mecánica,92
+F0240,L2,Matutino,ELÉCTRICA,35
+F0228,L2,Matutino,Eléctrica,11
+F0042,L2,Matutino,Hidráulica,14
+F0230,L2,Vespertino,Mecánica,17
+F0022,L3,MATUTINO, Control ,11
+F0281,L1,Nocturno,HIDRÁULICA,24
+F0109,L1,Vespertino,Mecánica,16
+F0178,L3,Vespertino,Control,18
+F0058,L1,Matutino,Eléctrica,50
+F0321,L1,Nocturno,Hidráulica,19
+F0204,L2,Matutino,Hidráulica,55
+F0299,L2, Vespertino ,Mecánica,32
+F0280,,Vespertino,Control,22
+F0397,L2, Matutino ,Mecánica,19
+F0171,L1,,Control,27
+F0030,L2,Vespertino,Mecánica,27
+F0163,L1,Vespertino,mecanica,33
+F0150,L1,Vespertino,Mecánica,32
+F0401,L1,Vespertino,Eléctrica,33
+F0200,L2,VESPERTINO,Eléctrica,44
+F0318,L3,Matutino,CONTROL,26
+F0095,L2,Matutino,Control,22
+F0424,L1,Matutino,Mecánica,26
+F0382,L1, Vespertino ,mecanica,29
+F0222,L1,Vespertino,Control,34
+F0086,L2,Nocturno,Hidráulica,17
+F0133,L2,MATUTINO,CONTROL,51
+F0188,L1,Nocturno,Eléctrica,40
+F0241,L3,Nocturno,Mecánica,22
+F0090,L1,Vespertino,Eléctrica,39
+F0012,L2,Vespertino,Eléctrica,45
+F0035,L1,vespertino,Mecánica,40
+F0218,L2,Nocturno,MECÁNICA,19
+F0073,L3,matutino,MECÁNICA,19
+F0388,L3,MATUTINO,Hidráulica,90
+F0269,L3,vespertino,Hidráulica,29
+F0256,L3,Matutino,Mecánica,47
+F0398,L2,Matutino,HIDRÁULICA,32
+F0140,L2,Nocturno,electrica,33
+F0418,L2,VESPERTINO,Mecánica,40
+F0402,L1, Matutino ,Eléctrica,20
+F0112,L1,Vespertino,Mecánica,40
+F0352,L3,Matutino,Mecánica,30
+F0013,L2,Matutino,Hidráulica,10
+F0221,L2,Matutino,HIDRÁULICA,49
+F0088,L2,Matutino,Control,40
+F0199,L2,Matutino,Mecánica,24
+F0214,L3,VESPERTINO,HIDRÁULICA,48
+F0377,L1, Vespertino ,electrica,43
+F0235,L1,Vespertino,Hidráulica,60
+F0403,L1,Matutino,Eléctrica,11
+F0391,L2,Vespertino,electrica,34
+F0333,L1,Matutino,mecanica,20
+F0097,L2,VESPERTINO,Eléctrica,35
+F0267,L3,Nocturno,Hidráulica,18
+F0064,L2,vespertino,Hidráulica,37
+F0223,L2,Nocturno,electrica,27
+F0096,L2,Matutino,Mecánica,25
+F0014,L2,nocturno,HIDRÁULICA,17
+F0018,L2,Vespertino,electrica,34
+F0306,L2,Vespertino,Control,24
+F0247,L2,Matutino,Hidráulica,26
+F0331,L2,,Hidráulica,45
+F0208,L1,Nocturno,Eléctrica,32
+F0091,L2,Nocturno,Control,22
+F0343,L1,Nocturno,Mecánica,17
+F0040,L1,Matutino,Eléctrica,43
+F0087,L1,Nocturno,Control,28
+F0182,L1,Matutino,Hidráulica,43
+F0289,L1,Nocturno,Eléctrica,38
+F0146,L1, Nocturno , Hidráulica ,31
+F0159,L2,Nocturno,Eléctrica,15
+F0348,L2,VESPERTINO,HIDRÁULICA,31
+F0310,L1, Matutino , Mecánica ,33
+F0311,L1,Nocturno,Mecánica,55
+F0339,L2,NOCTURNO,Control,28
+F0201,L3,VESPERTINO,HIDRÁULICA,34
+F0072,L3,Vespertino,Hidráulica,41
+F0327,L2,Matutino,Control,21
+F0358,L2,Nocturno,hidraulica,8
+F0307,L3,Matutino,Hidráulica,47
+F0335,L1,Nocturno,control,15
+F0400,L1,NOCTURNO,Mecánica,40
+F0330,L3,Vespertino,Hidráulica,18
+F0134,L1, Nocturno ,Hidráulica,26
+F0061,L1,Nocturno,Hidráulica,35
+F0320,L2,VESPERTINO,Eléctrica,42
+F0412,L3,NOCTURNO, Hidráulica ,27
+F0101,L2,matutino,Eléctrica,46
+F0020,L1,Vespertino,Eléctrica,25
+F0328,L2,Vespertino,Hidráulica,19
+F0413,L1,Nocturno,Control,19
+F0265,L2,Vespertino,Control,21
+F0277,L1,Matutino,Eléctrica,65
+F0009,L2,matutino,CONTROL,62
+F0284,L1,Nocturno,Eléctrica,23
+F0093,L2,vespertino,Eléctrica,36
+F0253,L2,Nocturno,Eléctrica,43
+F0033,L2,Matutino,electrica,30
+F0136,L1,Nocturno,Eléctrica,27
+F0023,L1,Nocturno,Mecánica,52
+F0063,L3,vespertino,electrica,27
+F0415,L2,Matutino,Mecánica,16
+F0216,L1,Vespertino,Mecánica,36
+F0360,L1,Vespertino,,23
+F0089,L2,Vespertino,Mecánica,19
+F0258,L1,Vespertino,Hidráulica,20
+F0053,L2,MATUTINO,control,20
+F0354,L1,Vespertino,Eléctrica,11
+F0174,L1,Nocturno,Mecánica,30
+F0036,L2,Matutino,mecanica,40
+F0179,L2,Nocturno, Eléctrica ,18
+F0168,L1,Matutino,Mecánica,19
+F0227,L3,Nocturno, Hidráulica ,10
+F0121,L3,Vespertino,Mecánica,25
+F0276,L2,Matutino,MECÁNICA,25
+F0045,L2,Vespertino,Hidráulica,24
+F0301,L2,Nocturno,Eléctrica,43
+F0325,L3,vespertino,Mecánica,53
+F0077,L1,Vespertino,Mecánica,33
+F0209,L1,Vespertino,Eléctrica,15
+F0213,L3,Matutino,Mecánica,29
+F0268,L1,Vespertino,Control,24
+F0312,L2,Matutino,Hidráulica,21
+F0217,L3,Matutino,Control,18
+F0379,L1,Nocturno,Mecánica,39
+F0010,L1,NOCTURNO,Mecánica,27
+F0350,L1,Nocturno,Mecánica,51
+F0420,L3,Nocturno,Mecánica,40
+F0286,L3, Vespertino ,Mecánica,38
+F0296,L2,Matutino,Hidráulica,33
+F0105,L1,Vespertino,Eléctrica,19
+F0313,L2,Vespertino,electrica,36
+F0372,L1,nocturno,mecanica,40
+F0423,L1,Matutino,Eléctrica,86
+F0092,L1,Matutino,Eléctrica,33
+F0183,L2,Matutino, Eléctrica ,28
+F0316,L3,Vespertino,Hidráulica,26
+F0392,L3,Nocturno,Control,35
+F0173,L2,Vespertino, Eléctrica ,26
+F0233,L1,Nocturno,Mecánica,16
+F0405,L3,Vespertino,Mecánica,30
+F0037,L1,Matutino,Hidráulica,69
+F0157,L3, Nocturno ,control,14
+F0003,L3,Vespertino, Eléctrica ,23
+F0243,L2,NOCTURNO,Control,28
+F0309,L1,Nocturno,Eléctrica,21
+F0290,L2, Vespertino ,hidraulica,43
+F0049,L3,Nocturno,electrica,33
+F0142,L2,Nocturno, Eléctrica ,23
+F0224,L2,Matutino,Mecánica,16
+F0353,L1,Matutino,Mecánica,19
+F0184,L3,MATUTINO,Hidráulica,18
+F0332,L1,Matutino,Hidráulica,57
+F0394,L1,Vespertino,Eléctrica,39
+F0161,L1,Matutino,MECÁNICA,13
+F0337,L1,NOCTURNO, Hidráulica ,17
+F0220,L1,Nocturno,Mecánica,29
+F0100,L1,Matutino,Eléctrica,35
+F0236,L2,Vespertino,Eléctrica,17
+F0118,L3,Matutino,Control,44
+F0342,L2,MATUTINO,Control,21
+F0002,L1,Matutino,Hidráulica,48
+F0114,,Vespertino,MECÁNICA,31
+F0395,L1,NOCTURNO,ELÉCTRICA,16
+F0175,L2,Matutino,Mecánica,33
+F0254,L1,Vespertino,mecanica,21
+F0378,L1,Nocturno,Eléctrica,83
+F0185,L2,Vespertino,MECÁNICA,37
+F0166,L2,Nocturno,Mecánica,43
+F0373,L3,Matutino,Mecánica,26
+F0275,L2,Nocturno,Mecánica,19
+F0193,L3,Nocturno,Hidráulica,40
+F0001,L1, Vespertino , Mecánica ,89
+F0055,L3,Matutino,ELÉCTRICA,73
+F0376,L2,Matutino,Mecánica,34
+F0029,L1,Matutino,Eléctrica,21
+F0207,L2,Nocturno,electrica,12
+F0384,L3,Nocturno,Hidráulica,36
+F0050,L1,Vespertino,Control,51
+F0351,L3,MATUTINO,Control,46
+F0021,L1,Nocturno,Control,14
+F0294,L1,Nocturno,Mecánica,53
+F0177,L1,MATUTINO,Eléctrica,25
+F0336,L1, Vespertino ,Mecánica,23
+F0380,L3,Matutino,Control,56
+F0034,L3,nocturno,Hidráulica,30
+F0172,L2,Vespertino,HIDRÁULICA,32
+F0008,L1,Vespertino,Mecánica,20
+F0319,L1,Matutino,Mecánica,35
+F0270,L2,Matutino,electrica,27
+F0107,L1,Nocturno,Mecánica,33
+F0098,L1,Matutino,Mecánica,14
+F0111,L3,Nocturno,Hidráulica,9
+F0361,L3, Vespertino ,Eléctrica,16
+F0070,L2,Vespertino,hidraulica,29
+F0347,L2,Nocturno,Eléctrica,15
+F0130,L2,Matutino,Hidráulica,17
+F0317,L1,nocturno,Mecánica,58
+F0259,L1,Nocturno,Hidráulica,48
+F0323,L2,Nocturno,Eléctrica,58
+F0151,L2,Matutino,Control,8
+F0338,L1,Matutino,Eléctrica,12
+F0027,L2,NOCTURNO,Control,47
+F0399,L2,Nocturno,Mecánica,43
+F0094,L2,Vespertino,Hidráulica,37
+F0149,L1,Vespertino,Eléctrica,26
+F0120,L2,Vespertino,hidraulica,41
+F0406,L1,VESPERTINO,Mecánica,33
+F0139,L1,Nocturno,Mecánica,17
+F0170,L3,Nocturno,ELÉCTRICA,61
+F0364,L2,matutino,Hidráulica,21
+F0203,L1,Vespertino,HIDRÁULICA,23
+F0148,L1,VESPERTINO,HIDRÁULICA,26
+F0278,L2,Vespertino,Hidráulica,29
+F0257,L1, Vespertino ,Eléctrica,24
+F0132,L2,Matutino, Eléctrica ,33
+F0250,L2,MATUTINO,Mecánica,29
+F0153,L1,VESPERTINO,Hidráulica,16
+F0363,L2,Nocturno,electrica,28

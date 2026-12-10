@@ -1,0 +1,66 @@
+id_inspeccion,inspector,estado_estructural,prioridad_intervencion,nivel_trafico,clase_antiguedad
+I028,Inspector 1,Regular,Media,Bajo,3
+I028,Inspector 1,Regular,Media,Bajo,3
+I025,Inspector 3,Crítico,Urgente,Alto,3
+I050,Inspector 2,Bueno,Baja,Medio,2
+I011,Inspector 3,Bueno,Baja,Bajo,1
+I042,Inspector 3,Bueno,Baja,,3
+I030,Inspector 3,Regular,Alta,Alto,2
+I059,Inspector 2,Regular,Media,Bajo,3
+I006,Inspector 1,Malo,Alta,Medio,2
+I046,Inspector 1,Regular,Baja,Bajo,3
+I016,Inspector 1,Regular,Media,Medio,3
+I009,Inspector 2,Muy bueno,Baja,Bajo,2
+I031,Inspector 1,Regular,Alta,Medio,3
+I049,Inspector 3,Crítico,Urgente,Bajo,3
+I051,Inspector 1,Malo,Alta,Medio,4
+I044,Inspector 1,Bueno,Media,Medio,3
+I014,Inspector 1,Regular,Media,Alto,3
+I029,Inspector 1,Regular,Alta,Alto,3
+I057,Inspector 2,Bueno,Media,Medio,2
+I043,Inspector 3,Bueno,Baja,Bajo,1
+I008,Inspector 3,Regular,Media,Alto,2
+I026,Inspector 3,Bueno,Baja,Medio,3
+I063,Inspector 2,Regular,Alta,Medio,3
+I020,Inspector 3,Crítico,Urgente,Alto,4
+I002,Inspector 3,Muy bueno,Baja,Medio,1
+I061,Inspector 1,Regular,Media,Bajo,3
+I048,Inspector 1,Bueno,,Bajo,2
+I062,Inspector 1,Bueno,Baja,Medio,2
+I021,Inspector 1,Bueno,Media,Medio,1
+I055,Inspector 1,Regular,Urgente,Alto,3
+I034,Inspector 3,Malo,Media,Alto,3
+I023,Inspector 1,Bueno,Baja,Medio,2
+I019,Inspector 3,Crítico,Urgente,Bajo,2
+I003,Inspector 1,Regular,Media,Medio,4
+I053,Inspector 1,Bueno,Media,Alto,2
+I060,Inspector 3,Malo,Alta,Alto,3
+I005,Inspector 3,Regular,Baja,Bajo,3
+I056,Inspector 3,Regular,Alta,Alto,3
+I036,Inspector 3,Bueno,Baja,Medio,3
+I037,Inspector 3,Bueno,Baja,Medio,2
+I047,Inspector 3,Regular,Baja,Medio,2
+I001,Inspector 1,Malo,Media,Medio,3
+I040,Inspector 1,Bueno,Alta,Medio,1
+I012,Inspector 2,Bueno,Media,Alto,1
+I045,Inspector 3,Regular,Media,Medio,3
+I024,Inspector 2,Regular,Media,Medio,4
+I018,Inspector 2,Regular,Alta,Medio,1
+I052,Inspector 2,Malo,Alta,Bajo,4
+I007,Inspector 2,Muy bueno,Baja,Bajo,2
+I032,Inspector 3,Regular,Media,Alto,1
+I039,Inspector 2,Regular,Media,Bajo,4
+I033,Inspector 1,Regular,Media,Medio,2
+I035,Inspector 1,Malo,Alta,Medio,3
+I004,Inspector 2,Malo,Alta,Medio,3
+I063,Inspector 2,Regular,Alta,Medio,3
+I013,Inspector 3,Bueno,Baja,Medio,2
+I038,Inspector 2,Bueno,Media,Medio,1
+I054,Inspector 1,,Alta,Medio,3
+I027,Inspector 1,Bueno,Baja,Medio,2
+I017,Inspector 2,Muy bueno,Baja,Medio,1
+I010,Inspector 3,Regular,Alta,Bajo,4
+I015,Inspector 3,Malo,Alta,Alto,2
+I022,Inspector 2,Bueno,Baja,Medio,3
+I058,Inspector 1,Bueno,Media,Medio,2
+I041,Inspector 2,Regular,Media,Medio,4
